@@ -1,0 +1,87 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Dhruv",
+      "email": "dhruvkumarsoni461@gmail.com",
+      "password": "$2a$10$ls7TLIE4nVXkohYMZa0.WO.9piCoRpzO2PhhDVLtZWsE661t3/vAy",
+      "createdAt": "2025-11-06T17:32:33.655Z"
+    },
+    {
+      "id": 2,
+      "name": "anirudh",
+      "email": "anirudh@gmail.com",
+      "password": "$2a$10$wu6VeP.uVMxcF2SzgbEDpeoh7wsRK7TjNC1tCMhCQZu588AQG4iYm",
+      "createdAt": "2025-11-06T17:47:38.901Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "doctor appontment",
+      "startTime": "2025-11-07T02:30",
+      "endTime": "2025-11-08T03:40",
+      "status": "SWAP_PENDING",
+      "userId": 1,
+      "createdAt": "2025-11-06T17:34:55.157Z"
+    },
+    {
+      "id": 2,
+      "title": "office meeting",
+      "startTime": "2025-11-08T02:00",
+      "endTime": "2025-11-08T23:15",
+      "status": "SWAPPABLE",
+      "userId": 1,
+      "createdAt": "2025-11-06T17:45:32.285Z"
+    },
+    {
+      "id": 3,
+      "title": "police station work",
+      "startTime": "2025-11-10T08:00",
+      "endTime": "2025-11-10T12:00",
+      "status": "BUSY",
+      "userId": 1,
+      "createdAt": "2025-11-06T17:46:58.766Z"
+    },
+    {
+      "id": 4,
+      "title": "call to mate",
+      "startTime": "2025-11-07T08:00",
+      "endTime": "2025-11-07T09:00",
+      "status": "BUSY",
+      "userId": 2,
+      "createdAt": "2025-11-06T17:48:34.060Z"
+    },
+    {
+      "id": 5,
+      "title": "doctor consult",
+      "startTime": "2025-08-11T02:30",
+      "endTime": "2025-08-11T03:40",
+      "status": "SWAP_PENDING",
+      "userId": 2,
+      "createdAt": "2025-11-06T17:50:23.377Z"
+    },
+    {
+      "id": 8,
+      "title": "office",
+      "startTime": "2025-11-08T08:00",
+      "endTime": "2025-11-08T11:15",
+      "status": "BUSY",
+      "userId": 2,
+      "createdAt": "2025-11-06T17:54:57.017Z"
+    }
+  ],
+  "swapRequests": [
+    {
+      "id": 1,
+      "requesterSlotId": 5,
+      "targetSlotId": 1,
+      "requesterUserId": 2,
+      "targetUserId": 1,
+      "createdAt": "2025-11-06T17:55:24.194Z"
+    }
+  ],
+  "nextUserId": 3,
+  "nextEventId": 9,
+  "nextSwapRequestId": 2
+}
